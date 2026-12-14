@@ -1,3 +1,5 @@
+# Source: https://github.com/ethanaicode/Adobe-Block-Hosts-List
+# Behavior: domain
 payload:
   - '+.adobe.de'
   - '+.adobe.io'
@@ -14,6 +16,7 @@ payload:
   - '+.adobedtm.com.edgekey.net'
   - '+.adobe.com-cn.edgesuite.net'
   - '+.adobe.com.edgesuite.net'
+  - '+.hstatic.io'
   - '3dns-1.adobe.com'
   - '3dns-2.adobe.com'
   - '3dns-3.adobe.com'
@@ -85,12 +88,15 @@ payload:
   - 'stls.adobe.com-cn.edgesuite.net.globalredir.akadns.net'
   - 'tss-geotrust-crl.thawte.com'
   - 'uds.licenses.adobe.com'
+  - 'utut-service.adobe.com'
   - 'wip.adobe.com'
   - 'wip1.adobe.com'
   - 'wip2.adobe.com'
   - 'wip3.adobe.com'
   - 'wip4.adobe.com'
+  - 'workflow-stage.licenses.adobe.com'
   - 'workflow-ui-prod.licensingstack.com'
+  - 'workflow.licenses.adobe.com'
   - 'wwis-dubc1-vip100.adobe.com'
   - 'wwis-dubc1-vip101.adobe.com'
   - 'wwis-dubc1-vip102.adobe.com'

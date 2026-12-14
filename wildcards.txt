@@ -1,0 +1,21 @@
+# 通配符域名后缀列表（用于生成 Adobe-Genuine-Block.yaml 中的 '+.<domain>' 规则）
+# 凡是匹配以下后缀（域名本身或其任意子域名）的上游 hosts 条目都会自动折叠为对应的 '+.<domain>' 规则。
+# 每行一个域名，支持 # 注释和空行；可写 'example.com' 或 '+.example.com'。
+# 注意：请勿添加 adobe.com，以免误杀 Adobe 官网、下载及正常服务。
+
+adobe.de
+adobe.io
+adobestats.io
+adobejanus.com
+adobelogin.com
+adobedtm.com
+adobeereg.com
+adobegenuine.com
+demdex.net
+omtrdc.net
+ood.opsource.net
+adobe.com.edgekey.net
+adobedtm.com.edgekey.net
+adobe.com-cn.edgesuite.net
+adobe.com.edgesuite.net
+hstatic.io
