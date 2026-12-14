@@ -1,0 +1,16 @@
+# 排除域名列表（从上游 hosts 中过滤高危误杀或公共基础设施域名）
+# 每行一个域名，支持 # 注释和空行：
+# - 精确排除：直接写域名，例如 k.sni.global.fastly.net
+# - 后缀排除：使用 '+.' 或 '.' 前缀，例如 +.example.com（排除该域名及其全部子域名）
+
+# 公共 CDN 共享接入节点（拉黑易误杀无关海外站点）
+k.sni.global.fastly.net
+a1815.dscr.akamai.net
+
+# 公共 CA 证书吊销检查（OCSP / CRL，拦截可能导致系统或软件校验证书超时）
+crl.verisign.net
+ocsp.spo1.verisign.com
+tss-geotrust-crl.thawte.com
+
+# 第三方公共监控统计域名
+bam.nr-data.net

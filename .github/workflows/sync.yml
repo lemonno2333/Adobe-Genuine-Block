@@ -10,6 +10,7 @@ on:
       - main
     paths:
       - 'wildcards.txt'
+      - 'excludes.txt'
       - 'scripts/sync_rules.py'
 
 permissions:
@@ -43,7 +44,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add Adobe-Genuine-Block.yaml Adobe-Genuine-Block-IP.yaml
+          git add Adobe-Genuine-Block.yaml
           if git diff --cached --quiet; then
             echo "No rule changes detected; skipping commit."
             exit 0
